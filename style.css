@@ -1,0 +1,52 @@
+/* Matches the app: white space, thin dividers, and purple only on the logo and one main button. */
+:root {
+  color-scheme: light;
+  --accent: #6045d9;
+  --ink: #1d1d23;
+  --text: #45454f;
+  --gray: #6b6b75;
+  --hairline: #ececf0;
+  --surface: #f4f4f6;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: white;
+  color: var(--text);
+  font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  overflow-wrap: break-word;
+}
+.page { max-width: 640px; margin: 0 auto; padding: 24px 20px 64px; }
+header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0 16px; padding-bottom: 32px; }
+.brand { display: flex; align-items: center; gap: 12px; color: var(--ink); font-weight: 700; font-size: 18px; letter-spacing: -0.2px; }
+.brand svg { width: 28px; height: 29px; display: block; }
+nav { display: flex; gap: 20px; }
+nav a { display: inline-block; padding: 12px 0; color: var(--gray); font-size: 15px; text-decoration: none; }
+nav a:hover { color: var(--ink); }
+nav a[aria-current] { color: var(--ink); font-weight: 600; }
+h1 { margin: 0 0 8px; color: var(--ink); font-size: 32px; line-height: 1.2; letter-spacing: -0.6px; }
+h2 { margin: 0 0 8px; color: var(--ink); font-size: 20px; line-height: 1.3; letter-spacing: -0.3px; }
+h3 { margin: 20px 0 4px; color: var(--ink); font-size: 17px; line-height: 1.4; }
+p { margin: 0 0 12px; }
+ul { margin: 0 0 12px; padding-left: 20px; }
+li { margin-bottom: 6px; }
+a { color: var(--ink); text-underline-offset: 3px; }
+a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 4px; }
+section { padding: 24px 0; border-top: 1px solid var(--hairline); }
+section > :last-child { margin-bottom: 0; }
+.lead { font-size: 19px; line-height: 1.5; color: var(--ink); }
+.meta { color: var(--gray); font-size: 15px; margin-bottom: 24px; }
+.button {
+  display: inline-block;
+  min-height: 52px;
+  padding: 14px 20px;
+  border-radius: 12px;
+  background: var(--accent);
+  color: white;
+  font-weight: 600;
+  text-decoration: none;
+}
+footer { border-top: 1px solid var(--hairline); padding-top: 24px; color: var(--gray); font-size: 15px; }
+@media (max-width: 420px) { h1 { font-size: 28px; } header { padding-bottom: 24px; } }
+@media print { nav, .button { display: none; } }
